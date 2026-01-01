@@ -1,0 +1,1 @@
+Read docs/00-vision.md dan create draft docs/02-scope.md for MVP, Follow docs/guardrails.md
